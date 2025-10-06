@@ -1,0 +1,15 @@
+[package]
+name = "rev_model"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "rev_model"
+path = "src/lib/lib.rs"
+
+[[bin]]
+name = "rev_service"
+path = "src/bin/service/main.rs"
+
+[dependencies]
+anyhow = "1.0.100"
